@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.env/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database (если не хочешь заливать)
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Редактировать предприятие</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container mt-4">
+    <h2>Редактировать предприятие</h2>
+    <form method="POST">
+        <div class="mb-3">
+            <label class="form-label">Название</label>
+            <input type="text" class="form-control" name="nazvanie" value="{{ enterprise.nazvanie }}" required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">ИНН</label>
+            <input type="text" class="form-control" name="inn" value="{{ enterprise.inn }}">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">ОКВЭД</label>
+            <input type="text" class="form-control" name="okved" value="{{ enterprise.okved }}">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Регион</label>
+            <input type="text" class="form-control" name="region" value="{{ enterprise.region }}">
+        </div>
+        <button type="submit" class="btn btn-success">Сохранить изменения</button>
+        <a href="/" class="btn btn-secondary">Отмена</a>
+    </form>
+</div>
+</body>
+</html>
